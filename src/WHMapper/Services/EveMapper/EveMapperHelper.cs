@@ -338,6 +338,14 @@ namespace WHMapper.Services.EveMapper
                                     bag.Add(new WormholeType("K162", EveSystemType.HS));
                                     bag.Add(new WormholeType("K162", EveSystemType.LS));
                                     bag.Add(new WormholeType("K162", EveSystemType.NS));
+                                    bag.Add(new WormholeType("K162", EveSystemType.Pochven));
+                                    bag.Add(new WormholeType("K162", EveSystemType.Thera));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C13));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C14));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C15));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C16));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C17));
+                                    bag.Add(new WormholeType("K162", EveSystemType.C18));
                                     break;
                                 case 10:
                                 case 11:

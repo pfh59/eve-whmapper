@@ -91,6 +91,8 @@ public class EveWHMapperHelperTest
     //https://github.com/pfh59/eve-whmapper/issues/207
     private const string C4_NAME_BUG_207 = "J1226-0";
 
+    private const string K162_NAME = "K162";
+
     private IEveMapperHelper _whEveMapper = null!;
 
     public EveWHMapperHelperTest()
@@ -280,5 +282,18 @@ public class EveWHMapperHelperTest
 
         var result_wh = await _whEveMapper.IsRouteViaWH(src2, dst2);
         Assert.False(result_wh);
+    }
+
+    //https://github.com/pfh59/eve-whmapper/issues/515
+    [Fact, Priority(6)]
+    public void K162_Covers_Every_Destination_Class()
+    {
+        var k162Destinations = _whEveMapper.WormholeTypes
+            .Where(x => x.Name == K162_NAME)
+            .Select(x => x.Destination)
+            .ToHashSet();
+
+        var expected = Enum.GetValues<EveSystemType>().Where(x => x != EveSystemType.None);
+        Assert.All(expected, type => Assert.Contains(type, k162Destinations));
     }
 }
