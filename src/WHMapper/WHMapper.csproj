@@ -48,7 +48,6 @@
     <PackageReference Include="OpenTelemetry.Instrumentation.Process" Version="1.22.0-rc.1" />
     <PackageReference Include="OpenTelemetry.Instrumentation.Runtime" Version="1.22.0" />
     <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.*" />
-    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.*" />
   </ItemGroup>
 
 </Project>
